@@ -2,124 +2,335 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/html-project-04/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vanilla App Template</title>
+    <meta
+      name="description"
+      content="Stitch — clothing designed for one. You."
+    />
+    <link rel="icon" type="image/svg+xml" href="/html-project-04/favicon.svg" />
+    <title>Stitch - Team Project</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <script type="module" crossorigin src="/html-project-04/index.js"></script>
-    <link rel="stylesheet" crossorigin href="/html-project-04/assets/styles-DvPDDfy5.css">
+    <link rel="stylesheet" crossorigin href="/html-project-04/assets/index-D6KWDIoV.css">
   </head>
   <body>
-    <header class="header">
-  <div class="container">
-    <nav class="nav">
-      <a class="nav-logo" href="./index.html" aria-label="Site logo">
-        <svg class="nav-logo-icon" width="100" height="30">
-          <use href="/html-project-04/assets/sprite-E8vg0sBb.svg#logo"></use>
-        </svg>
-      </a>
-      <ul class="nav-list">
-        <li class="nav-item">
-          <a class="nav-link {=$highlight-act}" href="./page-2.html">Page 2</a>
+    <!-- Header. Класи .logo і .nav перевикористовуються у футері -->
+<header class="header">
+  <div class="container header__container">
+    <a class="logo header__logo" href="./index.html" aria-label="Stitch — home">
+      <svg class="logo__icon" width="100" height="30" aria-hidden="true">
+        <use href="/html-project-04/assets/sprite-E8vg0sBb.svg#icon-logo"></use>
+      </svg>
+    </a>
+
+    <nav class="nav header__nav">
+      <ul class="nav__list">
+        <li class="nav__item">
+          <a class="nav__link" href="#manifesto">Manifesto</a>
         </li>
-        <li class="nav-item">
-          <a class="nav-link {=$highlight-curr}" href="./page-3.html">Page 3</a>
+        <li class="nav__item">
+          <a class="nav__link" href="#process">The Process</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="#works">Our Works</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="#principles">Our Principles</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="#materials">Materials</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="#testimonials">Testimonials</a>
         </li>
       </ul>
     </nav>
+
+    <a class="button header__button" href="#contacts">Start Your Creation</a>
+
+    <button
+      class="header__burger"
+      type="button"
+      aria-label="Open menu"
+      aria-expanded="false"
+      data-menu-open
+    >
+      <svg class="header__burger-icon" width="24" height="24" aria-hidden="true">
+        <use href="/html-project-04/assets/sprite-E8vg0sBb.svg#icon-burger"></use>
+      </svg>
+    </button>
   </div>
 </header>
 
+    <!-- Мобільне меню. Відкривається класом is-open (js/mobile-menu.js) -->
+<div class="mobile-menu" data-menu>
+  <div class="container mobile-menu__container">
+    <button
+      class="mobile-menu__close"
+      type="button"
+      aria-label="Close menu"
+      data-menu-close
+    >
+      <svg class="mobile-menu__close-icon" width="24" height="24" aria-hidden="true">
+        <use href="/html-project-04/assets/sprite-E8vg0sBb.svg#icon-close"></use>
+      </svg>
+    </button>
+
+    <nav class="mobile-menu__nav">
+      <ul class="mobile-menu__list">
+        <li><a class="mobile-menu__link" href="#manifesto">Manifesto</a></li>
+        <li><a class="mobile-menu__link" href="#process">The Process</a></li>
+        <li><a class="mobile-menu__link" href="#works">Our Works</a></li>
+        <li><a class="mobile-menu__link" href="#principles">Our Principles</a></li>
+        <li><a class="mobile-menu__link" href="#materials">Materials</a></li>
+        <li><a class="mobile-menu__link" href="#testimonials">Testimonials</a></li>
+      </ul>
+    </nav>
+
+    <a class="button mobile-menu__button" href="#contacts">Start Your Creation</a>
+  </div>
+</div>
+
 
     <main>
-      <!-- Loads the specified .html file -->
-      <section class="vite-promo">
-  <div class="container">
-    <div class="vite-promo-thumb">
-      <a
-        class="vite-promo-link"
-        href="https://vitejs.dev/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Link to Vite official website"
-        title="Vite.js  build tool"
-      >
-        <!-- Path to images as from index.html file -->
-        <img
-          class="pic"
-          src="/html-project-04/assets/vite-logo-9o_aqrTe.png"
-          alt="Vite logo"
-          width="640"
-          height="640"
-        />
-      </a>
-    </div>
-    <h1 class="main-title">
-      <span class="main-title-gradient">Vite</span>
-      Template by
-      <a
-        class="main-title-link"
-        href="https://github.com/goitacademy/vanilla-app-template"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        GoIT
-      </a>
-    </h1>
+      <section class="hero" id="hero">
+  <div class="container hero__container">
+    <h1 class="hero__title">Clothing Designed for One. You.</h1>
+    <p class="hero__text"><!-- TODO: опис з макета --></p>
+    <a class="button hero__button" href="#process">How It Works</a>
+
+    <!-- TODO: контентне зображення <img> з alt і srcset (1x, 2x) -->
   </div>
 </section>
 
-      <article class="badges">
+      <section class="manifesto" id="manifesto">
   <div class="container">
-    <ul class="badges-list">
-      <li class="badges-item">
-        <a
-          class="badges-link"
-          href="https://www.npmjs.com/package/vite-plugin-html-inject"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          HTML Inject
-        </a>
-      </li>
-      <li class="badges-item">
-        <a
-          class="badges-link"
-          href="https://www.npmjs.com/package/vite-plugin-full-reload"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Full Reload
-        </a>
-      </li>
-      <li class="badges-item">
-        <a
-          class="badges-link"
-          href="https://www.npmjs.com/package/postcss-sort-media-queries"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Sort Media Queries
-        </a>
-      </li>
+    <h2 class="manifesto__title">For the Ones Who Stand Out.</h2>
+
+    <ul class="manifesto__list">
+      <!--
+        TODO: картки цінностей бренду
+        li.manifesto__item
+          svg.manifesto__icon (іконку надіслати Денису для спрайту)
+          h3.manifesto__item-title
+          p.manifesto__item-text
+      -->
     </ul>
   </div>
-</article>
+</section>
+
+      <section class="process" id="process">
+  <div class="container">
+    <h2 class="process__title">From Concept to Reality.</h2>
+
+    <ul class="process__list">
+      <!--
+        TODO: картки кроків
+        li.process__item
+          span.process__number
+          (вертикальна лінія — через псевдоелемент)
+          h3.process__item-title
+          p.process__item-text
+      -->
+    </ul>
+  </div>
+</section>
+
+      <section class="works" id="works">
+  <div class="container">
+    <h2 class="works__title">Our Latest Creations</h2>
+    <p class="works__text"><!-- TODO: опис з макета --></p>
+
+    <ul class="works__list">
+      <!--
+        TODO: галерея
+        li.works__item
+          img.works__img (alt + srcset 1x, 2x)
+      -->
+    </ul>
+  </div>
+</section>
+
+      <section class="principles" id="principles">
+  <div class="container">
+    <h2 class="principles__title">Crafted with Intention, Not for the Masses.</h2>
+
+    <ul class="principles__list">
+      <!--
+        TODO: картки принципів
+        li.principles__item
+          h3.principles__item-title
+          p.principles__item-text
+      -->
+    </ul>
+
+    <!-- TODO: контентне зображення <img> з alt і srcset (1x, 2x) -->
+  </div>
+</section>
+
+      <section class="materials" id="materials">
+  <div class="container">
+    <h2 class="materials__title">Our Materials</h2>
+
+    <ul class="materials__list">
+      <!--
+        TODO: матеріали
+        li.materials__item
+          img.materials__img (alt + srcset 1x, 2x)
+          h3.materials__item-title
+          p.materials__item-text
+      -->
+    </ul>
+  </div>
+</section>
+
+      <section class="testimonials" id="testimonials">
+  <div class="container">
+    <h2 class="testimonials__title">Real Stories, Real Style</h2>
+
+    <ul class="testimonials__list">
+      <!--
+        TODO: відгуки
+        li.testimonials__item
+          p.testimonials__text
+          p.testimonials__author
+      -->
+    </ul>
+  </div>
+</section>
+
+      <section class="contacts" id="contacts">
+  <div class="container">
+    <h2 class="contacts__title">Bring Your Vision to Life</h2>
+    <p class="contacts__text">
+      You're in the right place. Share your thoughts with us, and we'll
+      collaborate to make your concept a reality.
+    </p>
+
+    <!-- Атрибути валідації вже за ТЗ. Для тексту — minlength/maxlength, а не min/max -->
+    <form class="contacts__form">
+      <label class="contacts__label" for="user-name">Name</label>
+      <input
+        class="contacts__input"
+        type="text"
+        id="user-name"
+        name="name"
+        minlength="5"
+        maxlength="64"
+        required
+      />
+
+      <label class="contacts__label" for="user-email">Email</label>
+      <input
+        class="contacts__input"
+        type="email"
+        id="user-email"
+        name="email"
+        pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}"
+        required
+      />
+
+      <label class="contacts__label" for="user-comment">Comment</label>
+      <textarea
+        class="contacts__textarea"
+        id="user-comment"
+        name="comment"
+        maxlength="500"
+      ></textarea>
+
+      <button class="button contacts__button" type="submit">
+        Start the Conversation
+      </button>
+    </form>
+
+    <!-- TODO: контентне зображення <img> з alt і srcset (1x, 2x) -->
+  </div>
+</section>
 
     </main>
 
-    <footer class="footer">
-  <div class="container">
-    <p class="footer-desc">
-      Made with ✨ by
-      <a
-        class="footer-link"
-        href="https://goit.global/ua/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        GoIT team
-      </a>
-    </p>
+    <!-- Footer. Логотип і меню працюють так само, як у хедері (класи .logo і .nav) -->
+<footer class="footer">
+  <div class="container footer__container">
+    <a class="logo footer__logo" href="./index.html" aria-label="Stitch — home">
+      <svg class="logo__icon" width="100" height="30" aria-hidden="true">
+        <use href="/html-project-04/assets/sprite-E8vg0sBb.svg#icon-logo"></use>
+      </svg>
+    </a>
+
+    <nav class="nav footer__nav">
+      <ul class="nav__list">
+        <li class="nav__item">
+          <a class="nav__link" href="#manifesto">Manifesto</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="#process">The Process</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="#works">Our Works</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="#principles">Our Principles</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="#materials">Materials</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="#testimonials">Testimonials</a>
+        </li>
+      </ul>
+    </nav>
+
+    <ul class="footer__socials">
+      <li>
+        <a
+          class="footer__social-link"
+          href="https://www.instagram.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
+        >
+          <svg width="24" height="24" aria-hidden="true">
+            <use href="/html-project-04/assets/sprite-E8vg0sBb.svg#icon-instagram"></use>
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a
+          class="footer__social-link"
+          href="https://x.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="X"
+        >
+          <svg width="24" height="24" aria-hidden="true">
+            <use href="/html-project-04/assets/sprite-E8vg0sBb.svg#icon-x"></use>
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a
+          class="footer__social-link"
+          href="https://www.youtube.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="YouTube"
+        >
+          <svg width="24" height="24" aria-hidden="true">
+            <use href="/html-project-04/assets/sprite-E8vg0sBb.svg#icon-youtube"></use>
+          </svg>
+        </a>
+      </li>
+    </ul>
+
+    <p class="footer__copyright">&copy; 2026 Stitch. All rights reserved.</p>
   </div>
 </footer>
 

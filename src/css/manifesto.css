@@ -1,11 +1,72 @@
 /* ===== Manifesto ===== */
 
 /* Mobile (375px) */
+.manifesto {
+  padding: var(--section-padding-large) 0;
+}
+
+.manifesto-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.manifesto-title {
+  margin-bottom: 24px;
+  font-size: var(--fs-h2);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.manifesto-text {
+  font-size: var(--fs-text-medium);
+}
+
+.manifesto-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 64px 48px;
+}
+
+.manifesto-item {
+  width: calc((100% - 48px) / 2);
+}
+
+.manifesto-icon-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 24px;
+}
+
+.manifesto-item-title {
+  margin-bottom: 24px;
+  font-size: var(--fs-h4);
+  font-weight: 700;
+  line-height: 1.3;
+}
 
 /* Tablet (768px) */
 @media screen and (min-width: 768px) {
+  .manifesto-intro {
+    max-width: 380px;
+  }
 }
 
 /* Desktop (1440px) */
 @media screen and (min-width: 1440px) {
+  .manifesto-container {
+    flex-direction: row;
+  }
+
+  .manifesto-intro {
+    flex-shrink: 0;
+    width: 380px;
+  }
+
+  .manifesto-list {
+    flex-grow: 1;
+  }
 }

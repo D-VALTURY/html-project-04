@@ -1,4 +1,53 @@
 /* ===== Header ===== */
+.header {
+  font-family: 'Roboto', sans-serif;
+  padding: 5px 64px;
+}
+.header > .container {
+  display: flex;
+  align-items: center;
+}
+.logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 3px;
+
+  font-weight: 500;
+  font-size: 31px;
+  line-height: 1.4;
+  color: #000;
+}
+.logo-icon {
+}
+.nav {
+  margin-left: auto;
+}
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.nav-item {
+}
+.nav-link {
+  font-weight: 400;
+  font-size: 16px;
+  padding: 11px 0px;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: #fff;
+}
+.nav-link-button {
+  border: 1px solid #000;
+  padding: 8px 20px;
+  width: 175px;
+  height: 40px;
+  background: #000;
+  color: #fff;
+}
 
 /* Mobile (375px) */
 

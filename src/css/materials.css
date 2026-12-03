@@ -3,16 +3,11 @@
   margin: 0 auto;
   padding: 64px 20px;
 }
-.container {
-  width: 100%;
-  max-width: 335px;
-  margin: 0 auto;
-}
+
 .materials-title {
   margin: 0 auto;
   margin-bottom: 40px;
 
-  font-family: 'Roboto', sans-serif;
   font-weight: 700;
   font-size: 36px;
   line-height: 1.2;
@@ -30,34 +25,34 @@
 .materials-image {
   display: block;
   width: 100%;
-  /*height: 100%;
-  object-fit: cover;*/
+  height: 100%;
+  object-fit: cover;
 }
 .materials-content {
-   
-    position: absolute;
+  position: absolute;
   left: 12px;
   right: 12px;
   bottom: 12px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
 
   max-height: 133px;
 }
 .materials-subtitle {
   margin: 0 0 12px;
-  font-family: 'Roboto', sans-serif;
+
   font-weight: 700;
   font-size: 18px;
   line-height: 1.4;
   color: #fff;
 }
 .materials-caption {
-
-  font-family: 'Roboto', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
   color: #fff;
-
 }
 
 /* Mobile (375px) */
@@ -67,9 +62,7 @@
   .materials {
     padding: 64px 32px;
   }
-  .container {
-    max-width: 704px;
-  }
+
   .materials-list {
     flex-direction: row;
     flex-wrap: wrap;
@@ -81,7 +74,6 @@
     width: calc((100% - 12px) / 2);
   }
   .materials-content {
-   
     min-height: 157px;
   }
 }
@@ -89,11 +81,9 @@
 /* Desktop (1440px) */
 @media screen and (min-width: 1440px) {
   .materials {
-    padding: 112px 64px;
+    padding: 112px 0;
   }
-  .container {
-    max-width: 1312px;
-  }
+
   .materials-title {
     font-size: 48px;
   }
@@ -105,7 +95,6 @@
     width: calc((100% - 12px * 4) / 5);
   }
   .materials-content {
-   
     min-height: 172px;
   }
   .materials-subtitle {

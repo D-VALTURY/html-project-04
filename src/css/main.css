@@ -105,6 +105,17 @@ button {
 }
 
 /* ===== База ===== */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Без анімації для тих, у кого в системі ввімкнено «зменшити рух» */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 body {
   font-family: var(--font-main);
   font-size: var(--fs-text-regular);

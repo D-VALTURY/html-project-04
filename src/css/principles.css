@@ -1,11 +1,135 @@
 /* ===== Our Principles ===== */
 
-/* Mobile (375px) */
-
-/* Tablet (768px) */
-@media screen and (min-width: 768px) {
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-/* Desktop (1440px) */
-@media screen and (min-width: 1440px) {
+body {
+  margin: 0;
+  background-color: #fff;
+  color: #000;
+  font-family: 'Roboto', sans-serif;
+}
+
+.principles {
+  padding: 64px 0;
+}
+
+.principles-container {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  width: 100%;
+  max-width: 375px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.principles-content {
+  min-width: 0;
+}
+
+.principles-title {
+  margin: 0 0 24px;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.principles-description {
+  margin: 0 0 48px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.principles-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.principles-item {
+  min-width: 0;
+}
+
+.principles-item-title {
+  margin: 0 0 16px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.principles-item-description {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.principles-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 616 / 658;
+}
+
+/* Tablet */
+
+@media (min-width: 768px) {
+  .principles-container {
+    max-width: 768px;
+    padding: 0 32px;
+  }
+
+  .principles-list {
+    flex-direction: row;
+    gap: 24px;
+  }
+
+  .principles-item {
+    flex: 1;
+  }
+}
+
+/* Desktop */
+
+@media (min-width: 1440px) {
+  .principles {
+    padding: 112px 0;
+  }
+
+  .principles-container {
+    max-width: 1440px;
+    flex-direction: row;
+    align-items: center;
+    gap: 80px;
+    padding: 0 64px;
+  }
+
+  .principles-content {
+    flex: 1;
+  }
+
+  .principles-title {
+    font-size: 48px;
+  }
+
+  .principles-description {
+    font-size: 18px;
+  }
+
+  .principles-item-title {
+    font-size: 20px;
+  }
+
+  .principles-image {
+    flex-shrink: 0;
+    width: 616px;
+  }
 }

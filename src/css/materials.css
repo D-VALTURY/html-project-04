@@ -1,7 +1,7 @@
 /* ===== Materials ===== */
 .materials {
   margin: 0 auto;
-  padding: 64px 20px;
+  padding: var(--section-padding-large) 0;
 }
 
 .materials-title {
@@ -59,10 +59,6 @@
 
 /* Tablet (768px) */
 @media screen and (min-width: 768px) {
-  .materials {
-    padding: 64px 32px;
-  }
-
   .materials-list {
     flex-direction: row;
     flex-wrap: wrap;
@@ -80,10 +76,6 @@
 
 /* Desktop (1440px) */
 @media screen and (min-width: 1440px) {
-  .materials {
-    padding: 112px 0;
-  }
-
   .materials-title {
     font-size: 48px;
   }

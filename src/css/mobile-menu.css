@@ -39,6 +39,11 @@
   background-color: var(--color-black);
 }
 
+.menu-close-btn:active {
+  color: var(--color-white);
+  background-color: var(--color-neutral-dark);
+}
+
 .menu-list {
   display: flex;
   flex-direction: column;
@@ -48,14 +53,22 @@
 
 .menu-link {
   display: block;
-  padding: 12px 0;
+  padding: 12px 4px;
   font-size: var(--fs-text-large);
-  transition: color var(--transition);
+  border: var(--border-width) solid transparent;
+  transition:
+    border-color var(--transition),
+    background-color var(--transition);
 }
 
 .menu-link:hover,
 .menu-link:focus-visible {
-  color: var(--color-neutral);
+  border-color: var(--color-border);
+}
+
+.menu-link:active {
+  border-color: var(--color-border);
+  background-color: var(--color-neutral-lighter);
 }
 
 .menu-link-button-tablet {

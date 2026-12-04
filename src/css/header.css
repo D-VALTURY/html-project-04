@@ -1,6 +1,6 @@
 /* ===== Header ===== */
 
-header {
+.header {
   padding: 0;
 }
 
@@ -32,14 +32,22 @@ header {
 
 .nav-link {
   font-weight: 400;
-  padding: 11px 0px;
+  padding: 11px 4px;
   font-size: var(--fs-text-regular);
-  transition: color var(--transition);
+  border: var(--border-width) solid transparent;
+  transition:
+    border-color var(--transition),
+    background-color var(--transition);
 }
 
 .nav-link:hover,
-.nav-link:focus {
-  color: var(--color-neutral);
+.nav-link:focus-visible {
+  border-color: var(--color-border);
+}
+
+.nav-link:active {
+  border-color: var(--color-border);
+  background-color: var(--color-neutral-lighter);
 }
 
 .nav-link-button {
@@ -71,6 +79,12 @@ header {
   background-color: var(--color-white);
 }
 
+.nav-link-button:active {
+  color: var(--color-black);
+  background-color: var(--color-neutral-light);
+  border-color: var(--color-neutral);
+}
+
 .menu-btn {
   width: 40px;
   height: 40px;
@@ -81,6 +95,21 @@ header {
   background-color: transparent;
   margin-left: auto;
   border: var(--border-width) solid var(--color-border);
+  color: var(--color-text);
+  transition:
+    color var(--transition),
+    background-color var(--transition);
+}
+
+.menu-btn:hover,
+.menu-btn:focus-visible {
+  color: var(--color-white);
+  background-color: var(--color-black);
+}
+
+.menu-btn:active {
+  color: var(--color-white);
+  background-color: var(--color-neutral-dark);
 }
 
 /* Tablet (768px) */

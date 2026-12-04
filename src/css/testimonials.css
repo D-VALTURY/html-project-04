@@ -1,13 +1,8 @@
 /* ===== Testimonials ===== */
-/**,
-*::before,
-*::after {
-  box-sizing: border-box;
-}*/
 
 /* Mobile (375px) */
 .testimonials {
-  padding: 64px 0;
+  padding: var(--section-padding-large) 0;
 }
 
 .testimonials-title {
@@ -28,13 +23,9 @@
   padding: 32px;
   border: 1px solid #000;
   width: 100%;
-  /*width: 335px;*/
-
-  box-sizing: border-box;
   background-color: #fff;
 }
-.testimonials-info {
-}
+
 .testimonials-review {
   margin-bottom: 24px;
 

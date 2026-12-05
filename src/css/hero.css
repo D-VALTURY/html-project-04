@@ -2,7 +2,7 @@
 
 /* Mobile (375px) */
 .hero {
-  padding: var(--section-padding-small) 0;
+  padding: var(--section-padding-large) 0;
 }
 
 .hero-container {
@@ -93,10 +93,6 @@
 
 /* Desktop (1440px) */
 @media screen and (min-width: 1440px) {
-  .hero {
-    padding: var(--section-padding-small) 0;
-  }
-
   .hero-container {
     gap: 24px;
   }

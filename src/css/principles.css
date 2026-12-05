@@ -1,18 +1,5 @@
 /* ===== Our Principles ===== */
 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  background-color: #fff;
-  color: #000;
-  font-family: 'Roboto', sans-serif;
-}
-
 .principles {
   padding: 64px 0;
 }
@@ -21,10 +8,6 @@ body {
   display: flex;
   flex-direction: column;
   gap: 48px;
-  width: 100%;
-  max-width: 375px;
-  margin: 0 auto;
-  padding: 0 20px;
 }
 
 .principles-content {
@@ -82,11 +65,6 @@ body {
 /* Tablet */
 
 @media (min-width: 768px) {
-  .principles-container {
-    max-width: 768px;
-    padding: 0 32px;
-  }
-
   .principles-list {
     flex-direction: row;
     gap: 24px;
@@ -105,11 +83,9 @@ body {
   }
 
   .principles-container {
-    max-width: 1440px;
     flex-direction: row;
     align-items: center;
     gap: 80px;
-    padding: 0 64px;
   }
 
   .principles-content {

@@ -70,5 +70,18 @@
 }
 
 .footer {
+    padding-top: 48px;
     padding-bottom: 48px;
+}
+
+.footer-nav-link a,
+.footer-social-link {
+   transition: color var(--transition);
+}
+
+.footer-nav-link a:hover,
+.footer-nav-list a:focus-visible,
+.footer-social-link:hover,
+.footer-social-link:focus-visible {
+    color: var(--color-neutral);
 }

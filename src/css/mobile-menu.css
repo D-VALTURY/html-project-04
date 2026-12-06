@@ -1,11 +1,109 @@
-/* ===== Mobile menu ===== */
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background-color: var(--color-bg);
+  display: none;
+}
 
-/* Mobile (375px) */
+.mobile-menu.is-open {
+  display: block;
+}
+
+.menu-header {
+  height: 72px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.menu-close-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background-color: transparent;
+  border: var(--border-width) solid var(--color-border);
+  color: var(--color-text);
+  transition:
+    color var(--transition),
+    background-color var(--transition);
+}
+
+.menu-close-btn:hover,
+.menu-close-btn:focus-visible {
+  color: var(--color-white);
+  background-color: var(--color-black);
+}
+
+.menu-close-btn:active {
+  color: var(--color-white);
+  background-color: var(--color-neutral-dark);
+}
+
+.menu-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.menu-link {
+  display: block;
+  padding: 12px 4px;
+  font-size: var(--fs-text-large);
+  border: var(--border-width) solid transparent;
+  transition:
+    border-color var(--transition),
+    background-color var(--transition);
+}
+
+.menu-link:hover,
+.menu-link:focus-visible {
+  border-color: var(--color-border);
+}
+
+.menu-link:active {
+  border-color: var(--color-border);
+  background-color: var(--color-neutral-lighter);
+}
+
+.menu-link-button-tablet {
+  display: none;
+}
+
+.menu-link-button-mobile {
+  margin-top: 32px;
+  width: 100%;
+}
 
 /* Tablet (768px) */
 @media screen and (min-width: 768px) {
+  .menu-link-button-tablet {
+    display: inline-flex;
+    height: 40px;
+    margin-left: auto;
+    margin-right: 16px;
+  }
+
+  .menu-link-button-mobile {
+    display: none;
+  }
+
+  .menu-list {
+    gap: 24px;
+  }
 }
 
 /* Desktop (1440px) */
 @media screen and (min-width: 1440px) {
+  .mobile-menu {
+    display: none;
+  }
+  .mobile-menu.is-open {
+    display: none;
+  }
 }

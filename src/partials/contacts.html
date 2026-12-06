@@ -2,57 +2,74 @@
   <div class="container">
     <div class="contacts-layout">
       <div class="contacts-content">
-    <h2 class="contacts-title">Bring Your Vision to Life</h2>
-    <p class="contacts-description">You're in the right place. Share your thoughts with us, and we'll collaborate to make your concept a reality.</p>
+        <h2 class="contacts-title">Bring Your Vision to Life</h2>
+        <p class="contacts-description">
+          You're in the right place. Share your thoughts with us, and we'll
+          collaborate to make your concept a reality.
+        </p>
 
-    <form class="contacts-form" method="post">
-      <div class="contacts-field">
-        <label for="contacts-name">Name*</label>
-        <input
-        id="contacts-name"
-        name="name"
-        type="text"
-        placeholder="Your name"
-        autocomplete="name"
-        required
-        aria-describedby="contacts-name-error"
-        />
-        <p class="contacts-error" id="contacts-name-error">Please enter your name.</p>
+        <form class="contacts-form" method="post">
+          <div class="contacts-field">
+            <label for="contacts-name">Name*</label>
+            <input
+              id="contacts-name"
+              minlength="5"
+              maxlength="64"
+              name="name"
+              type="text"
+              placeholder="Your name"
+              autocomplete="name"
+              required
+              aria-describedby="contacts-name-error"
+            />
+            <p class="contacts-error" id="contacts-name-error">
+              Please enter your name.
+            </p>
+          </div>
+
+          <div class="contacts-field">
+            <label for="contacts-email">Email*</label>
+            <input
+              id="contacts-email"
+              pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+              name="email"
+              type="email"
+              placeholder="Your email"
+              autocomplete="email"
+              required
+              aria-describedby="contacts-email-error"
+            />
+            <p class="contacts-error" id="contacts-email-error">
+              Please enter a valid email address.
+            </p>
+          </div>
+
+          <div class="contacts-field">
+            <label for="contacts-vision">Describe Your Vision</label>
+            <textarea
+              id="contacts-vision"
+              maxlength="500"
+              name="vision"
+              rows="5"
+              placeholder="Tell us about the concept you're imagining. What's the story? What feeling should it evoke? The more details, the better we can understand your unique style."
+            ></textarea>
+          </div>
+
+          <button class="button contacts-button" type="submit">
+            Start the Conversation
+          </button>
+        </form>
       </div>
 
-      <div class="contacts-field">
-        <label for="contacts-email">Email*</label>
-        <input
-        id="contacts-email"
-        name="email"
-        type="email"
-        placeholder="Your email"
-        autocomplete="email"
-        required
-        aria-describedby="contacts-email-error"
-        />
-        <p class="contacts-error" id="contacts-email-error">Please enter a valid email address.</p>
-      </div>
-
-      <div class="contacts-field">
-        <label for="contacts-vision">Describe Your Vision</label>
-        <textarea
-        id="contacts-vision"
-        name="vision"
-        rows="5"
-        placeholder="Tell us about the concept you're imagining. What's the story? What feeling should it evoke? The more details, the better we can understand your unique style."></textarea>
-      </div>
-
-      <button class="contacts-button" type="submit">Start the Conversation</button>
-    </form>
+      <img
+        class="contacts-image"
+        src="./img/contacts-sketch.jpg"
+        srcset="./img/contacts-sketch.jpg 1x, ./img/contacts-sketch@2x.webp 2x"
+        alt="Clothing sketches, fabric swatches, and a measuring tape on a worktable"
+        width="616"
+        height="734"
+        loading="lazy"
+      />
+    </div>
   </div>
-
-  <img class="contacts-image" 
-  src="./img/contacts-sketch.jpg"
-  srcset="./img/contacts-sketch.jpg 1x, ./img/contacts-sketch@2x.jpg 2x"
-  alt="Clothing sketches, fabric swatches, and a measuring tape on a worktable"
-  loading="lazy"
-  />
-</div>
-</div>
 </section>

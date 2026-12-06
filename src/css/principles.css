@@ -1,11 +1,111 @@
 /* ===== Our Principles ===== */
 
-/* Mobile (375px) */
-
-/* Tablet (768px) */
-@media screen and (min-width: 768px) {
+.principles {
+  padding: var(--section-padding-large) 0;
 }
 
-/* Desktop (1440px) */
-@media screen and (min-width: 1440px) {
+.principles-container {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.principles-content {
+  min-width: 0;
+}
+
+.principles-title {
+  margin: 0 0 24px;
+  font-size: var(--fs-h2);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.principles-description {
+  margin: 0 0 48px;
+  font-size: var(--fs-text-medium);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.principles-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.principles-item {
+  min-width: 0;
+}
+
+.principles-item-title {
+  margin: 0 0 16px;
+  font-size: var(--fs-h6);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.principles-item-description {
+  margin: 0;
+  font-size: var(--fs-text-regular);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.principles-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 616 / 658;
+}
+
+/* Tablet */
+
+@media (min-width: 768px) {
+  .principles-list {
+    flex-direction: row;
+    gap: 24px;
+  }
+
+  .principles-item {
+    flex: 1;
+  }
+}
+
+/* Desktop */
+
+@media (min-width: 1440px) {
+  .principles {
+    padding: 112px 0;
+  }
+
+  .principles-container {
+    flex-direction: row;
+    align-items: center;
+    gap: 80px;
+  }
+
+  .principles-content {
+    flex: 1;
+  }
+
+  .principles-title {
+    font-size: 48px;
+  }
+
+  .principles-description {
+    font-size: 18px;
+  }
+
+  .principles-item-title {
+    font-size: 20px;
+  }
+
+  .principles-image {
+    flex-shrink: 0;
+    width: 616px;
+  }
 }

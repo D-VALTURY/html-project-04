@@ -105,6 +105,17 @@ button {
 }
 
 /* ===== База ===== */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Без анімації для тих, у кого в системі ввімкнено «зменшити рух» */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 body {
   font-family: var(--font-main);
   font-size: var(--fs-text-regular);
@@ -155,6 +166,7 @@ body {
 }
 
 /* ===== Спільна кнопка ===== */
+
 .button {
   display: inline-flex;
   align-items: center;
@@ -176,4 +188,10 @@ body {
 .button:focus-visible {
   color: var(--color-black);
   background-color: var(--color-white);
+}
+
+.button:active {
+  color: var(--color-black);
+  background-color: var(--color-neutral-light);
+  border-color: var(--color-neutral);
 }

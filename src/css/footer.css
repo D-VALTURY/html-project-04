@@ -1,10 +1,6 @@
 /* ===== Footer ===== */
 
 /* Mobile (375px) */
-.footer {
-  padding: var(--section-padding-medium) 0;
-}
-
 .footer-top {
   display: flex;
   flex-direction: column;
@@ -111,4 +107,8 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
+}
+
+.footer {
+  padding-bottom: 48px;
 }

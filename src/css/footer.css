@@ -110,5 +110,18 @@
 }
 
 .footer {
-  padding-bottom: 48px;
+    padding-top: 48px;
+    padding-bottom: 48px;
+}
+
+.footer-nav-list a,
+.footer-social-link {
+   transition: color var(--transition);
+}
+
+.footer-nav-list a:hover,
+.footer-nav-list a:focus-visible,
+.footer-social-link:hover,
+.footer-social-link:focus-visible {
+    color: var(--color-neutral);
 }
